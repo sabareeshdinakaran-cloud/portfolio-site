@@ -1,0 +1,157 @@
+.page {
+  min-height: calc(100vh - 60px);
+  max-width: 720px;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.about-page {
+  gap: 2.5rem;
+}
+
+.about-header {
+  padding-top: clamp(2rem, 8vw, 4rem);
+}
+
+.about-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6b6b6b;
+  margin-bottom: 0.5rem;
+}
+
+.about-title {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  margin: 0;
+  color: #1a1a1a;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.about-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.75rem 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.about-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .about-intro {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.about-photo {
+  flex-shrink: 0;
+  width: 220px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #e5e7eb;
+}
+
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.intro-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.lead {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #1a1a1a;
+  margin: 0 0 0.75rem 0;
+  line-height: 1.5;
+}
+
+.intro-text p:last-child {
+  margin: 0;
+  color: #4a4a4a;
+  line-height: 1.65;
+  font-size: 0.9375rem;
+}
+
+.section-title {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  color: #1a1a1a;
+}
+
+.skills-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: #4a4a4a;
+  line-height: 1.7;
+  font-size: 0.9375rem;
+}
+
+.skills-list li {
+  margin-bottom: 0.35rem;
+}
+
+.skills-list li:last-child {
+  margin-bottom: 0;
+}
+
+.contact-text {
+  margin: 0 0 0.75rem 0;
+  color: #4a4a4a;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.contact-link {
+  display: inline-block;
+  font-weight: 500;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 0.9375rem;
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+.page-footer {
+  margin-top: auto;
+  padding-top: 2rem;
+  padding-bottom: 1.5rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.page-footer p {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: #6b6b6b;
+}
